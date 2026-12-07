@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Foundry Smelting Halls</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="game-container">
+
+    <h1>🔥 FOUNDRY SMELTING HALLS</h1>
+
+    <div class="hud">
+
+        <span>PHASE: <b id="phase">1</b>/20</span>
+
+        <span>SCORE: <b id="score">0</b></span>
+
+        <span>PRESSURE: <b id="pressure">50</b>%</span>
+
+        <span>LIVES: <b id="lives">3</b></span>
+
+    </div>
+
+    <canvas id="gameCanvas"
+
+            width="950"
+
+            height="520">
+
+    </canvas>
+
+    <div class="message" id="message">
+
+        Equalize the U-tube pressure!
+
+    </div>
+
+    <div class="controls">
+
+        <button onclick="moveLeft()">◀ LEFT</button>
+
+        <button onclick="jump()">▲ JUMP</button>
+
+        <button onclick="moveRight()">RIGHT ▶</button>
+
+        <button onclick="activate()">ACTIVATE</button>
+
+    </div>
+
+    <button onclick="restartGame()" class="restart">
+
+        RESTART GAME
+
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
